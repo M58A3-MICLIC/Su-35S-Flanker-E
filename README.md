@@ -1,9 +1,8 @@
-Please add Nikkorap's Blueprinter first before adding dll flie.
+Please install Nikkorap's Blueprinter first before adding this mod's DLL file.
 
-Nikkorap's Blueprinter mod address: https://github.com/nikkorap/NOBlueprinter-Releases/releases/latest
+Nikkorap's Blueprinter releases: https://github.com/nikkorap/NOBlueprinter-Releases/releases/latest
 
-Copyright for the aircraft models belongs to Gaijin Entertainment.
-
-Intellectual property rights for the actual aircraft designs belong to AVIC CAC.
-
-Background music provided by Eagle Dynamics.
+### Credits
+- Aircraft models: Copyright belongs to Gaijin Entertainment.
+- Actual aircraft design: Intellectual property rights belong to Sukhoi Design Bureau / United Aircraft Corporation (UAC).
+- Background music: Originating from Eagle Dynamics (DCS: Flaming Cliffs 3).
